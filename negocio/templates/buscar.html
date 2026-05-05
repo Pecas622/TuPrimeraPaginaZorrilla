@@ -1,0 +1,22 @@
+{% extends 'base.html' %}
+
+{% block contenido %}
+<h1>Buscar Producto</h1>
+
+<form method="GET">
+    <input type="text" name="nombre" placeholder="Buscar producto">
+    <button>Buscar</button>
+</form>
+
+<div class="container">
+{% if resultados %}
+    {% for producto in resultados %}
+        <div class="card">
+            <h3>{{ producto.nombre }}</h3>
+            <p>${{ producto.precio }}</p>
+        </div>
+    {% endfor %}
+{% endif %}
+</div>
+
+{% endblock %}

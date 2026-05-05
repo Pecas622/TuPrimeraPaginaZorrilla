@@ -1,0 +1,102 @@
+/* RESET */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/* FONDO */
+body{
+    background:#0b0f1a;
+    color:#e8eefc;
+}
+
+/* NAVBAR */
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 40px;
+    background:#111c38;
+    border-bottom:1px solid rgba(255,255,255,0.1);
+}
+
+nav a{
+    color:#e8eefc;
+    text-decoration:none;
+    margin:0 10px;
+    font-weight:500;
+}
+
+nav a:hover{
+    color:#3b82f6;
+}
+
+/* TITULOS */
+h1{
+    text-align:center;
+    margin:30px 0;
+}
+
+/* GRID PRODUCTOS */
+.container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit, minmax(250px,1fr));
+    gap:20px;
+    padding:30px;
+}
+
+/* CARD */
+.card{
+    background:#111c38;
+    padding:20px;
+    border-radius:12px;
+    border:1px solid rgba(255,255,255,0.08);
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-5px);
+}
+
+/* BOTON */
+.btn{
+    display:inline-block;
+    margin-top:10px;
+    padding:10px 15px;
+    background:#3b82f6;
+    color:white;
+    border:none;
+    border-radius:8px;
+    text-decoration:none;
+    transition:0.3s;
+}
+
+.btn:hover{
+    background:#2563eb;
+}
+
+/* FORMULARIOS */
+form{
+    max-width:400px;
+    margin:30px auto;
+    display:flex;
+    flex-direction:column;
+}
+
+input, textarea{
+    margin:10px 0;
+    padding:10px;
+    border-radius:8px;
+    border:none;
+}
+
+button{
+    padding:10px;
+    background:#22c55e;
+    border:none;
+    color:white;
+    border-radius:8px;
+    cursor:pointer;
+}

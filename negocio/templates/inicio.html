@@ -1,0 +1,20 @@
+{% extends 'base.html' %}
+
+{% block contenido %}
+<h1>Productos</h1>
+
+<div class="container">
+{% for producto in productos %}
+    <div class="card">
+        <h3>{{ producto.nombre }}</h3>
+        <p>${{ producto.precio }}</p>
+        <p>{{ producto.descripcion }}</p>
+
+        <a class="btn" href="https://wa.me/261XXXXXXX?text=Hola quiero {{ producto.nombre }}">
+            Comprar
+        </a>
+    </div>
+{% endfor %}
+</div>
+
+{% endblock %}

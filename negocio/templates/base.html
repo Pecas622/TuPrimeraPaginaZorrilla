@@ -1,0 +1,31 @@
+{% load static %}
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Mi Negocio</title>
+    <link rel="stylesheet" href="{% static 'css/styles.css' %}">
+</head>
+<body>
+
+<nav>
+    <h2>Mi Negocio</h2>
+    <div>
+        <a href="/">Inicio</a>
+        <a href="/categoria/">Categoria</a>
+        <a href="/producto/">Producto</a>
+        <a href="/cliente/">Cliente</a>
+        <a href="/buscar/">Buscar</a>
+    </div>
+</nav>
+{% if messages %}
+    {% for message in messages %}
+        <div style="background:#22c55e; padding:10px; margin:10px; border-radius:8px;">
+            {{ message }}
+        </div>
+    {% endfor %}
+{% endif %}
+{% block contenido %}
+{% endblock %}
+
+</body>
+</html>
